@@ -1,0 +1,24 @@
+# Private / local automation & submission assets (strictly excluded from public repo)
+scripts/
+assets/
+docs/
+config/
+output/handwritten_pdfs/
+output/html_embeds/
+output/html_final/
+output/benchmarks/
+
+# Binary, temporary, and document files
+*.docx
+*.pdf
+*.exe
+*.out
+*.o
+*.obj
+*.bin
+*.pyc
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
